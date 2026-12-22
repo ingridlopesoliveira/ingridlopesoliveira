@@ -1,7 +1,11 @@
-<h2 align="center">Olá, eu sou Ingrid Lopes 😉</h2>
+<h2 align="start">Olá, eu sou Ingrid Lopes 😉</h2>
 
 <p align="start">
-  Desenvolvedora Full Stack Pleno | React, Node.js (NestJS) | Sistemas de Alta Escala
+  Desenvolvedora Full Stack | React, Node.js (NestJS), React Native | Sistemas de Alta Escala
+</p>
+
+<p align="start">
+Desenvolvimento full stack em aplicações web e Mobile, com React, React Native e NestJS. Atuo de ponta a ponta, da interface à API, hoje meu trabalho é manter e evoluir projetos do time Bayer na empresa Maxxi.
 </p>
 
 ---
